@@ -1,0 +1,12 @@
+# Ignore the local SQLite database
+fixlab.db
+
+# Ignore all hidden files and folders (those starting with a dot)
+.*
+
+# But keep the .gitignore file itself!
+!.gitignore
+
+__pycache__/
+fixlab.egg-info
+secrets.sh
